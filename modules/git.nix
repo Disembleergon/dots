@@ -4,9 +4,12 @@
   programs.git = {
     enable = true;
 
-    settings.user = {
-      name = "Tom Pekrul";
-      email = "tom.pekrul1@gmail.com";
+    settings = {
+      core.editor = "hx";
+      user = {
+        name = "Tom Pekrul";
+        email = "tom.pekrul1@gmail.com";
+      };
     };
   };
 

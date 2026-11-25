@@ -15,7 +15,7 @@
       {
         name = "nix";
         auto-format = true;
-        formatter.command = "nixfmt";
+        formatter.command = "nixfmt -";
       }
       {
         name = "rust";
