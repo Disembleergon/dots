@@ -9,6 +9,7 @@
     proton-vpn
     mpv
     telegram-desktop
+    typesetter
 
     # DEV
     arduino-ide
