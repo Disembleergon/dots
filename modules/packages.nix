@@ -10,6 +10,7 @@
     mpv
     telegram-desktop
     typesetter
+    fractal
 
     # DEV
     arduino-ide
