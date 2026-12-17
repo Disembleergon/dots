@@ -29,9 +29,6 @@
     enable = true;
   };
 
-  # THUNDERBIRD
-  programs.thunderbird.enable = true;
-
   # OBSIDIAN
   programs.obsidian.enable = true;
 
