@@ -3,14 +3,19 @@
   home.packages = with pkgs; [
 
     # GENERAL
+    proton-vpn
+    typesetter
+
+    # COMMUNICATION
+    telegram-desktop
+    fractal
+
+    # MEDIA
     bitwig-studio
     ardour
+    mixxx
     cables
-    proton-vpn
     mpv
-    telegram-desktop
-    typesetter
-    fractal
 
     # DEV
     arduino-ide
